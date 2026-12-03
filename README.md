@@ -16,5 +16,4 @@ Welcome to my GitHub profile! 🚀
 
 ## 📢 You can find me here
 
-- 🌐 [My personal website](https://brunopinto.netlify.app/)
 - 📧 [Email](mailto:brunommpinto@sapo.pt)
